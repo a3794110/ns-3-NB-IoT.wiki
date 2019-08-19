@@ -5,9 +5,7 @@ This article offer the **description of NB-IoT RA example script** and **the bri
 This part of project is based on ns-3 LTE module, hence, **naming systems of functions are the same as LTE module**. (funciton names and using way is same as LTE module) **Tables I** shows the parameters in this project.
 
 <center>
-
-[Imgur](https://imgur.com/LcHLlZa)
-
+![]( https://imgur.com/LcHLlZa)
 </center>
 
 
