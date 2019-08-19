@@ -12,7 +12,7 @@ This part of project is based on ns-3 LTE module, hence, **naming systems of fun
 
 It is worth mentioning that the NB-IoT random access will initiate in any attach procedure when you use our project.
 
-### 2.1 What this example script avalible ?
+### 2.1 What this example script capable of ?
 
 There are 1 UE and 1 eNodeB in this scenario; we can observer the effection of CE level mechanism with modying the distance between UE and eNodeB.
 
