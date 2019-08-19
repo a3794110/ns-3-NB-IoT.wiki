@@ -46,7 +46,7 @@ Access delay in our simulation is defined as the time interval between the time 
 Following figure illustrates the results of the simulation we performed through the aforementioned scenario.
 <center>
 
-![image alt](https://i.imgur.com/ZBY9rsj.png =400x200)
+![1](https://i.imgur.com/ZBY9rsj.png )
 
 </center>
 
@@ -56,7 +56,7 @@ The outage probability is defined as the probability that the device unable to s
 Following figure illustrates the results of the simulation we performed through the aforementioned scenario.
 <center>
 
-![image alt](https://i.imgur.com/77y0gW6.png =400x200)
+![2](https://i.imgur.com/77y0gW6.png)
 
 </center>
 
@@ -68,7 +68,7 @@ Then these UEs start RA, if CE level mechanism works in our works, the correspon
 
 <center>
 
-![image alt](https://i.imgur.com/dtCqpzb.png =400x300) 
+![3](https://i.imgur.com/dtCqpzb.png) 
 
 </center>
 
@@ -77,6 +77,6 @@ The figure shows that UEs are allocated in the delay time interval as we expecte
 
 <center>
 
-![image alt](https://i.imgur.com/KNS4zXt.png =400x200) 
+![4](https://i.imgur.com/KNS4zXt.png) 
 
 </center>
