@@ -36,9 +36,9 @@ There are two types of simulation scenario of channel utilization statistic buil
 
 </center>
 
-The calculation will shown in result log when scheduler called. 
+The statistical result will shown in result log when scheduler called. 
 
-**EX:**
+**Example (NPDCCH scheduler schedules 4 UEs first, then NPUSCH scheduler schedule 4 UEs):**
 
 ```
 -----------------RNTI table size: 4-----------------
