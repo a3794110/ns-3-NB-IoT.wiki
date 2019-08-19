@@ -41,6 +41,38 @@ The calculation will shown in result log when scheduler called.
 **EX:**
 
 ```
+-----------------RNTI table size: 4-----------------
+RNTI: 8 Rep: 4 StartSf: 2 Offset: 0
+RNTI: 7 Rep: 4 StartSf: 2 Offset: 0.125
+RNTI: 21 Rep: 4 StartSf: 2 Offset: 0.25
+RNTI: 30 Rep: 4 StartSf: 2 Offset: 0.375
+----------------------------------------------------
+Search Space UE Specific Searching for rnti: 30 Start...
+rnti: 30 rep: 4 startsf: 2 offset: 0.375
+Search Space UE Specific Searching for rnti: 30 Complete
+------------------------------------------------
+|  DCI(1) for RNTI: 30 in frame 342 subframe 10  |
+------------------------------------------------
+i_ue: 4
+m_rnti size: 4
+rnti: 8
+rnti: 7
+rnti: 21
+rnti: 30
+------------NPDCCH Statistical Results------------
+|UEs            |4
+|MIB-NB         |1
+|SIB1-NB        |0
+|NPSS           |1
+|NSSS           |1
+|DCI            |4
+|Used subframes |7
+|Total subframes|12
+|Efficiency     |58.3333%
+--------------------------------------------------
+.
+.
+.
 -------------NPDSCH/NPUSCH Scheduler-------------
 RNTI: 30
 startframe: 387
