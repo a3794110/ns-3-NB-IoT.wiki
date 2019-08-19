@@ -6,7 +6,7 @@ This part of project is based on ns-3 LTE module, hence, **naming systems of fun
 
 <center>
 
-![](https://imgur.com/LcHLlZa) 
+[[https://imgur.com/LcHLlZa]]
 
 </center>
 
