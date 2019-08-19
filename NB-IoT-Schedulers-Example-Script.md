@@ -28,8 +28,8 @@ This part of project is based on ns-3 LTE module, hence, **naming systems of fun
 This example script allows user to **observe the channel utilization** with **different number of UEs**. 
 
 There are two types of simulation scenario of channel utilization statistic build in this script. (**T-A + T-B** or **T-A + T-C** which are shown in following figure)
-* ***T-A + T-B:*** NPDCCH + NPDSCH
-* ***T-A + T-C:*** NPDCCH + NPUSCH
+* ***T-A + T-B:*** NPDCCH + NPDSCH (Apply DCI to UEs with NPDCCH, then eNodeB trasmits data to UEs with DCI configuration)
+* ***T-A + T-C:*** NPDCCH + NPUSCH (Apply DCI to UEs with NPDCCH, then UEs trasmits data to eNodeB with DCI configuration)
 <center>
 
 ![3](https://i.imgur.com/HezfgEL.png)
