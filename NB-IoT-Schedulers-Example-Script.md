@@ -1,7 +1,7 @@
 # ns-3 Schedulers example script
 
 ## 1. Overview
-This article offer the **description of NB-IoT Schedulers example script** and **the brief performance validation referred from article** [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).
+This article offer the **description of NB-IoT Schedulers example script** and **the brief performance validation referred from article** [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).
 
 It is worth mentioning that we only implenent schedulers (SIB1-NB, NPDCCH and NPDSCH/NPUSCH) on eNodeB (**We implement RA on both UE and eNodeb; however, we only implement schedulers on eNodeB**). In other words, you can only observe the NB-IoT schedulers performance on eNodeB with this project. 
 
@@ -81,7 +81,7 @@ alpha: offset option, NPDCCH offset, 0 for proposed method, 1 for conventional m
 ```
 It is worth mentioning that we offer a **purposed NPDCCH scheduler method** in this script; you can choose **use it** or **conventional method** with **modifying parameter alpha**. 
 
-The detail of this purposed method is offered in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).
+The detail of this purposed method is offered in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).
 
 For more detail of modifying parameters, user can run following command:
 
@@ -95,7 +95,7 @@ For more detail of modifying parameters, user can run following command:
 
 
 ## 3. Performance Evaluation
-We evaluate our implementation with three perspectives: (briefly refer from article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).)
+We evaluate our implementation with three perspectives: (briefly refer from article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).)
 * **NPDCCH Channel Utilization** 
 * **NPDSCH Channel Utilization**
 * **NPUSCH Channel Utilization**
@@ -105,7 +105,7 @@ We evaluate our implementation with three perspectives: (briefly refer from arti
 
 We calculate the NPDCCH Channel utilization with **different repetition number** in **40ms**.
 
-The definition of channel utilization is shown in figure in section 2.1 (T-A). The detail of this experiment is in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).
+The definition of channel utilization is shown in figure in section 2.1 (T-A). The detail of this experiment is in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).
 
 Following figure illustrates the results of the simulation we performed through the aforementioned scenario.
 <center>
@@ -117,7 +117,7 @@ Following figure illustrates the results of the simulation we performed through 
 ### 3.2. NPDSCH Channel Utilization: #####
 We calculate the NPDSCH Channel utilization with **different repetition number** in **40ms**.
 
-The definition of channel utilization is shown in figure in section 2.1 (T-B). The detail of this experiment is in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).
+The definition of channel utilization is shown in figure in section 2.1 (T-B). The detail of this experiment is in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).
 
 Following figure illustrates the results of the simulation we performed through the aforementioned scenario.
 <center>
@@ -129,7 +129,7 @@ Following figure illustrates the results of the simulation we performed through 
 ### 3.3. NPUSCH Channel Utilization #####
 We calculate the NPUSCH Channel utilization with **different repetition number** in **40ms**.
 
-The definition of channel utilization is shown in figure in section 2.1 (T-C). The detail of this experiment is in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).
+The definition of channel utilization is shown in figure in section 2.1 (T-C). The detail of this experiment is in article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).
 
 <center>
 
