@@ -27,7 +27,7 @@ This part of project is based on ns-3 LTE module, hence, **naming systems of fun
 
 This example script allows user to **observe the channel utilization** with **different number of UEs**. 
 
-There are two types of channel utilization calculation build in this script. (**T-A + T-B** or **T-A + T-C** which are shown in following figure)
+There are two types of simulation scenario of channel utilization statistic build in this script. (**T-A + T-B** or **T-A + T-C** which are shown in following figure)
 * ***T-A + T-B:*** NPDCCH + NPDSCH
 * ***T-A + T-C:*** NPDCCH + NPUSCH
 <center>
