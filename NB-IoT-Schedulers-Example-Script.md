@@ -94,8 +94,8 @@ For more detail of modifying parameters, user can run following command:
 ```
 
 
-## 3. Validation
-We valid our implementation with three perspectives: (briefly refer from article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).)
+## 3. Performance Evaluation
+We evaluate our implementation with three perspectives: (briefly refer from article [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1AOPB7SBYNIGs9xm2eaoXVam0Y6oW07nw/view?usp=sharing).)
 * **NPDCCH Channel Utilization** 
 * **NPDSCH Channel Utilization**
 * **NPUSCH Channel Utilization**
