@@ -10,6 +10,7 @@ This part of project is based on ns-3 LTE module, hence, **naming systems of fun
 
 </center>
 
+It is worth mentioning that the NB-IoT random access will initiate in any attach procedure when you use our project.
 
 ### 2.1 What this example srcipt do ?
 
