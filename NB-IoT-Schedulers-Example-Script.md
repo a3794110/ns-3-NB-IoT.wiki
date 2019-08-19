@@ -23,7 +23,7 @@ This part of project is based on ns-3 LTE module, hence, **naming systems of fun
 </center>
 
 
-### 2.1 What this example srcipt do ?
+### 2.1 What this example script capable of ?
 
 This example script allows user to **observe the channel utilization** with **different number of UEs**. 
 
