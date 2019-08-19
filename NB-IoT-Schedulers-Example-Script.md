@@ -87,7 +87,7 @@ For more detail of modifying parameters, user can run following command:
 
      ./waf --run "scratch/NB-IoT_scheduler_example --PrintHelp"
 
-**EX:** If you like to run with **NPDCCH + NPUSCH** and convetional method with 4 UE:
+**EX:** If you like to run with **NPDCCH + NPUSCH** and **convetional method** with **4 UE**:
 
 ```
 ./waf --run "scratch/NB-IoT_scheduler_example --nunberOfNodes=4 --ch=0 --alpha=1"
