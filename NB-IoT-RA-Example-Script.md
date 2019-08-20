@@ -14,7 +14,7 @@ It is worth mentioning that the NB-IoT random access will initiate in any attach
 
 ### 2.1 What this example script capable of ?
 
-There are 1 UE and 1 eNodeB in this scenario; we can observer the effection of CE level mechanism with modying the distance between UE and eNodeB.
+There are 1 UE and 1 eNodeB in this scenario; we can observe the effection of CE level mechanism with modying the distance between UE and eNodeB.
 
 ### 2.2 How to run the example srcipt ?
 We offer an example script for observing NB-IoT RA on ns-3.
