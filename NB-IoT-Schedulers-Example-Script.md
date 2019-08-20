@@ -1,5 +1,3 @@
-# ns-3 Schedulers example script
-
 ## 1. Overview
 This article offer the **description of NB-IoT Schedulers example script** and **the brief performance validation referred from article** [Simulating NB-IoT Scheduler: Using ns-3 as an Example](https://drive.google.com/file/d/1qAG6mTjKeFjokdqFP5QDan21bhWGXEJY/view?usp=sharing).
 
